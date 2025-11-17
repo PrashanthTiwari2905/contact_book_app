@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>📒 Contact Book</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>📒 Contact Book</h1>
+
+    <form id="contactForm">
+      <input type="text" name="name" placeholder="Name" required />
+      <input type="text" name="phone" placeholder="Phone" required />
+      <input type="email" name="email" placeholder="Email" />
+      <input type="text" name="notes" placeholder="Notes" />
+      <button type="submit">Add Contact</button>
+    </form>
+
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="🔍 Search contacts..."
+      style="margin-top: 10px; width: 98%;"
+    />
+
+    <div id="contactList" style="margin-top: 20px;"></div>
+
+    <!-- Success Popup -->
+    <div id="successPopup" class="popup">
+      <div class="popup-content">
+        <span class="popup-icon">✅</span>
+        <p>Contact added successfully!</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

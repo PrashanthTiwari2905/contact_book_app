@@ -1,0 +1,44 @@
+✅ MongoDB Connected
+🚀 Server running on port 5000
+📝 Incoming contact data: {
+  name: 'prashant',
+  phone: '+916361401733',
+  email: 'tiwariprashanth.2905@gmail.com',
+  notes: 'hfhhyfvj'
+}
+✅ Contact saved: {
+  name: 'prashant',
+  phone: '+916361401733',
+  email: 'tiwariprashanth.2905@gmail.com',
+  notes: 'hfhhyfvj',
+  _id: new ObjectId('691ab2c415212e85a35e1127'),
+  __v: 0
+}
+📝 Incoming contact data: {
+  name: 'subh',
+  phone: '225371718',
+  email: 'prashanthtiwari.ds2023@vemanait.edu.in',
+  notes: 'kcdsmlm'
+}
+✅ Contact saved: {
+  name: 'subh',
+  phone: '225371718',
+  email: 'prashanthtiwari.ds2023@vemanait.edu.in',
+  notes: 'kcdsmlm',
+  _id: new ObjectId('691ab2e515212e85a35e112a'),
+  __v: 0
+}
+📝 Incoming contact data: {
+  name: 'Cool Cod',
+  phone: '6248787621',
+  email: 'udsubhuhz@gmail.com',
+  notes: 'jebwjcjw'
+}
+✅ Contact saved: {
+  name: 'Cool Cod',
+  phone: '6248787621',
+  email: 'udsubhuhz@gmail.com',
+  notes: 'jebwjcjw',
+  _id: new ObjectId('691ab2f815212e85a35e112d'),
+  __v: 0
+}
